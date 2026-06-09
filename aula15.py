@@ -1,0 +1,7 @@
+# nome=input('qual é seu nome? ')
+# print(f'o seu nome é {nome}')
+numero1=input('digite um numero: ')
+numero2=input('digite outro numero:')
+int_numero_1=int(numero1)
+int_numero2=int(numero2)
+print(f'a soma dos numeros é {int_numero_1+int_numero2}')
