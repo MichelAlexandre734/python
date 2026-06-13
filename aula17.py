@@ -2,21 +2,20 @@
 #se /se nao se / se nao 
 
 
-condiçao1=False
-condiçao2=False
-condiçao3=True
-condiçao4=False
-if condiçao1:
-    print('esse é o codigo if')
-elif condiçao2:
-    print('codigo pra condiçao2')   
-elif condiçao3:
-    print('codigo pra condiçao3')    
-elif condiçao4:
-    print('codigo pra condiçao4')             
+consicao1=False
+condicao2=False
+condicao3=True
+condicao4=True
+if consicao1:
+    print('codigo para condiçao1')
+elif condicao2:
+    print('codigo da condiçao 2 verdadeiro')
+elif condicao3:
+      print('codigo da condiçao 3 verdadeiro')
+elif condicao4:
+       print('codigo da condiçao 4 verdadeiro')      
+
 else:
-    print('nenhuma condiçao satisfeita')    
-
+    print('nenhuma condiçao foi satisteita')    
 print('fora do if')    
-
 

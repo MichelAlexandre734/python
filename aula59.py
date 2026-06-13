@@ -4,10 +4,11 @@ split - divide uma string (list)
 join - une uma string
 """
 frase='  olha so que    , coisa interesante     '
-lisa_de_palavras_cruas=frase.split(', ')
-lista_frases=[]
-for i,frase in enumerate(lisa_de_palavras_cruas):
-    lista_frases.append(lisa_de_palavras_cruas[i].strip())
-# print(lista_frases)
-frases_unidas='-'.join(lista_frases)
+lista_de_palavras=frase.split(',')
+lista_frases_fixed=[]
+for i,frase in enumerate(lista_de_palavras):
+   lista_frases_fixed.append(lista_de_palavras[i].strip())
+# print(lista_de_palavras)   
+# print(lista_frases_fixed)
+frases_unidas=', '.join(lista_de_palavras)
 print(frases_unidas)
